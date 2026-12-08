@@ -24,8 +24,8 @@ RUN chmod +x /usr/local/bin/install-php-extensions  \
       sockets \
       @composer \
     && curl -sS https://get.symfony.com/cli/installer | bash \
-    && mv /root/.symfony5/bin/symfony /usr/local/bin/symfony \
-    && rm -rf /root/.symfony5 \
+    && mv /root/.config/symfony-cli/bin/symfony /usr/local/bin/symfony \
+    && rm -rf /root/.config/symfony-cli \
     && chmod +x /usr/local/bin/symfony \
     && rm -rf /var/cache/apk/*
 

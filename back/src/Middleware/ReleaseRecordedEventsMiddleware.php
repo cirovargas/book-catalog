@@ -5,10 +5,10 @@ declare(strict_types=1);
 namespace App\Middleware;
 
 use DDD\Application\Event\EventRecorder;
-use Symfony\Component\EventDispatcher\EventDispatcherInterface;
 use Symfony\Component\Messenger\Envelope;
 use Symfony\Component\Messenger\Middleware\MiddlewareInterface;
 use Symfony\Component\Messenger\Middleware\StackInterface;
+use Symfony\Contracts\EventDispatcher\EventDispatcherInterface;
 
 class ReleaseRecordedEventsMiddleware implements MiddlewareInterface
 {
